@@ -1,4 +1,10 @@
-﻿entity.id,entity.name,entity.categoryId,entity.value,entity.pageUrl,entity.inventory,entity.margin,entity.custom1,entity.custom2,entity.custom3,entity.custom4,entity.message,entity.thumbnailUrl
+﻿## RECSRecommendations Upload File
+## RECS''## RECS'' indicates a Recommendations pre-process header. Please do not remove these lines.
+## RECS
+## RECSUse this file to upload product display information to Recommendations. Each product has its own row. Each line must contain 19 values and if not all are filled a space should be left.
+## RECSThe last 100 columns (entity.custom1 - entity.custom100) are custom. The name 'customN' can be replaced with a custom name such as 'onSale' or 'brand'.
+## RECSIf the products already exist in Recommendations then changes uploaded here will override the data in Recommendations. Any new attributes entered here will be added to the product''s entry in Recommendations.
+## RECSentity.id,entity.name,entity.categoryId,entity.value,entity.pageUrl,entity.inventory,entity.margin,entity.custom1,entity.custom2,entity.custom3,entity.custom4,entity.message,entity.thumbnailUrl
 "2825558,fibra 1gbps movil ilimitada,movil+fibra,59.00,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2825558&tcli=0&tta=1/,,,""router wifi 6,tarifa movil movil ilimitada,sin tv"",,,,,"
 "2940820,fibra 600mbps movil 60gb,movil+fibra,42.55,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2940820&tcli=0&tta=1/,,,""router wifi 6,tarifa movil movil 60gb,sin tv"",,,,,"
 "2940806,fibra 600mbps,fibra,26.30,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2940806&tcli=0&tta=3/,,,""router wifi 6,sin tv"",,,,,"

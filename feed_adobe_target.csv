@@ -1,7 +1,7 @@
-﻿entity.id,entity.name,entity.categoryId,entity.value,entity.pageUrl,entity.inventory,entity.margin,entity.custom1,entity.custom2,entity.custom3,entity.custom4,entity.message
-"2825558,fibra 1gbps movil ilimitada,movil+fibra,59.00,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2825558&tcli=0&tta=1/,,,""router wifi 6,tarifa movil movil ilimitada,sin tv"",,,,,"
-"2940820,fibra 600mbps movil 60gb,movil+fibra,42.55,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2940820&tcli=0&tta=1/,,,""router wifi 6,tarifa movil movil 60gb,sin tv"",,,,,"
-"2940806,fibra 600mbps,fibra,26.30,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2940806&tcli=0&tta=3/,,,""router wifi 6,sin tv"",,,,,"
+﻿## RECSentity.id,entity.name,entity.categoryId,entity.value,entity.pageUrl,entity.inventory,entity.margin,entity.custom1,entity.custom2,entity.custom3,entity.custom4,entity.message,entity.thumbnailUrl
+"2825558,fibra 1gbps movil ilimitada,movil+fibra,59.00,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2825558&tcli=0&tta=1/,,,""router wifi 6,tarifa movil movil ilimitada,sin tv"",,,,,,"
+"2940820,fibra 600mbps movil 60gb,movil+fibra,42.55,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2940820&tcli=0&tta=1/,,,""router wifi 6,tarifa movil movil 60gb,sin tv"",,,,,,"
+"2940806,fibra 600mbps,fibra,26.30,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2940806&tcli=0&tta=3/,,,""router wifi 6,sin tv"",,,,,,"
 "2940851,fibra 1gbps,fibra,36.29,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2940851&tcli=0&tta=3/,,,""router wifi 6,sin tv"",,,,,"
 "4214699,fibra 1gbps,fibra,37.70,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=4214699&tcli=0&tta=3,,,""router wifi 6,vodafone tv"",,,,,"
 2941008,movil 60gb,movil,13.60,https://www.vodafone.es/c/tienda-online/particulares/contratacion/?id=2941008&tcli=0&tta=2/,,,sin tv,,,,,
